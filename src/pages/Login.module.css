@@ -1,0 +1,550 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+/* ===== PAGE ===== */
+
+.page{
+  min-height:100vh;
+  background:#f5f7ff;
+  font-family:'Nunito',sans-serif;
+  overflow:hidden;
+  position:relative;
+  color:#0f172a;
+}
+
+/* ===== STAR CANVAS ===== */
+
+.stars{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.25;
+  z-index:0;
+}
+
+/* ===== BACKGROUND LAYERS ===== */
+
+.bgLayer1,
+.bgLayer2,
+.bgLayer3{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(120px);
+}
+
+.bgLayer1{
+  width:600px;
+  height:600px;
+  background:rgba(37,99,235,.25);
+  top:-200px;
+  left:-200px;
+}
+
+.bgLayer2{
+  width:500px;
+  height:500px;
+  background:rgba(124,58,237,.2);
+  right:-200px;
+  top:30%;
+}
+
+.bgLayer3{
+  width:800px;
+  height:400px;
+  background:rgba(37,99,235,.15);
+  bottom:-200px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+/* ===== NAVBAR ===== */
+
+.nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid #e5e7ff;
+  z-index:100;
+}
+
+.logo{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  text-decoration:none;
+}
+
+.logoIcon{
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+}
+
+.logoText{
+  font-family:'Exo 2';
+  font-weight:800;
+  color:#0f172a;
+}
+
+.navLinks{
+  display:flex;
+  gap:20px;
+}
+
+.navLink{
+  text-decoration:none;
+  color:#475569;
+  font-weight:600;
+  transition:.2s;
+}
+
+.navLink:hover{
+  color:#2563eb;
+}
+
+/* ===== MAIN LAYOUT ===== */
+
+.main{
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:60px;
+  padding:120px 100px;
+  align-items:center;
+}
+
+/* ===== LEFT SIDE ===== */
+
+.leftSide{
+  max-width:520px;
+}
+
+.leftBadge{
+  background:#eef2ff;
+  color:#2563eb;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 14px;
+  border-radius:6px;
+  font-family:'Space Mono';
+  font-size:12px;
+}
+
+.badgeDot{
+  width:6px;
+  height:6px;
+  background:#2563eb;
+  border-radius:50%;
+}
+
+.leftTitle{
+  margin-top:20px;
+  font-family:'Exo 2';
+  font-size:clamp(40px,6vw,72px);
+  font-weight:800;
+}
+
+.leftAccent{
+  color:#7c3aed;
+}
+
+.leftSub{
+  margin-top:16px;
+  color:#64748b;
+  line-height:1.6;
+}
+
+/* ===== STATS ===== */
+
+.leftStats{
+  margin-top:30px;
+  display:flex;
+  gap:30px;
+}
+
+.leftStat{
+  display:flex;
+  flex-direction:column;
+}
+
+.leftStatNum{
+  font-family:'Space Mono';
+  font-size:24px;
+  color:#2563eb;
+}
+
+.leftStatLabel{
+  font-size:12px;
+  color:#64748b;
+}
+
+/* ===== FLOATING CARDS ===== */
+
+.floatCards{
+  margin-top:40px;
+  display:flex;
+  gap:20px;
+}
+
+.floatCard{
+  display:flex;
+  gap:8px;
+  background:white;
+  border:1px solid #e5e7ff;
+  padding:10px 14px;
+  border-radius:8px;
+  animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-12px)}
+}
+
+/* ===== RIGHT SIDE CARD ===== */
+
+.card{
+  position:relative;
+  background:white;
+  padding:40px;
+  border-radius:16px;
+  border:1px solid #e5e7ff;
+  box-shadow:0 20px 60px rgba(37,99,235,.15);
+  backdrop-filter:blur(20px);
+  animation:cardEnter .8s ease;
+}
+
+@keyframes cardEnter{
+  from{opacity:0; transform:translateY(40px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+/* ===== CARD HEADER ===== */
+
+.cardHeader{
+  text-align:center;
+}
+
+.cardIcon{
+  width:56px;
+  height:56px;
+  margin:auto;
+  border-radius:12px;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:24px;
+}
+
+.cardTitle{
+  margin-top:14px;
+  font-family:'Exo 2';
+  font-weight:800;
+  font-size:24px;
+}
+
+.cardSub{
+  color:#64748b;
+  font-size:14px;
+}
+
+/* ===== TABS ===== */
+
+.tabs{
+  display:flex;
+  margin-top:20px;
+  border:1px solid #e5e7ff;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.tab{
+  flex:1;
+  padding:10px;
+  background:white;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.tabActive{
+  background:#2563eb;
+  color:white;
+}
+
+/* ===== FORM ===== */
+
+.form{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.label{
+  font-size:13px;
+  color:#64748b;
+}
+
+.inputWrap{
+  position:relative;
+}
+
+.inputIcon{
+  position:absolute;
+  left:10px;
+  top:50%;
+  transform:translateY(-50%);
+}
+
+.input{
+  width:100%;
+  padding:10px 12px 10px 32px;
+  border-radius:8px;
+  border:1px solid #dbe4ff;
+  transition:.2s;
+}
+
+.input:focus{
+  outline:none;
+  border-color:#2563eb;
+  box-shadow:0 0 0 2px rgba(37,99,235,.15);
+}
+
+/* ===== BUTTON ===== */
+
+.submitBtn{
+  margin-top:10px;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.submitBtn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 30px rgba(37,99,235,.3);
+}
+
+/* ===== GUEST BUTTON ===== */
+
+.guestBtn{
+  margin-top:10px;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #e5e7ff;
+  background:white;
+  cursor:pointer;
+}
+
+/* ===== TEXT ===== */
+
+.switchText{
+  margin-top:16px;
+  font-size:13px;
+  color:#64748b;
+}
+
+.switchBtn{
+  border:none;
+  background:none;
+  color:#2563eb;
+  font-weight:600;
+  cursor:pointer;
+}
+/* ===== QUANTUM FORMULA DANCE ===== */
+
+.quantumFormulas{
+
+  position:absolute;
+  bottom:40px;
+  left:0;
+  width:100%;
+
+  display:flex;
+  justify-content:center;
+  gap:40px;
+
+  pointer-events:none;
+}
+
+.formula{
+
+  font-family:'Space Mono',monospace;
+  font-size:18px;
+  color:#2563eb;
+
+  opacity:.7;
+
+  animation:formulaFloat 8s ease-in-out infinite;
+
+  transform-style:preserve-3d;
+}
+
+.formula:nth-child(2){
+  animation-delay:-2s;
+}
+
+.formula:nth-child(3){
+  animation-delay:-4s;
+}
+
+.formula:nth-child(4){
+  animation-delay:-1s;
+}
+
+.formula:nth-child(5){
+  animation-delay:-3s;
+}
+
+/* floating 3D motion */
+
+@keyframes formulaFloat{
+
+  0%{
+    transform:translateY(0) rotateY(0deg) scale(1);
+  }
+
+  50%{
+    transform:translateY(-20px) rotateY(25deg) scale(1.1);
+  }
+
+  100%{
+    transform:translateY(0) rotateY(0deg) scale(1);
+  }
+
+}
+
+/* ===== FLOATING QUANTUM FORMULAS ===== */
+
+.quantumFormulas{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+}
+
+/* individual formula */
+
+.formula{
+  position:absolute;
+
+  font-family:'Space Mono',monospace;
+  font-size:18px;
+
+  color:#2563eb;
+
+  opacity:.6;
+
+  animation:quantumFloat 12s ease-in-out infinite;
+
+  transition:transform .25s ease;
+
+  transform-style:preserve-3d;
+}
+
+/* different random positions */
+
+.formula:nth-child(1){
+  top:15%;
+  left:10%;
+}
+
+.formula:nth-child(2){
+  top:25%;
+  right:12%;
+}
+
+.formula:nth-child(3){
+  bottom:25%;
+  left:20%;
+}
+
+.formula:nth-child(4){
+  top:60%;
+  right:18%;
+}
+
+.formula:nth-child(5){
+  bottom:10%;
+  left:50%;
+}
+
+/* floating motion */
+
+@keyframes quantumFloat{
+
+  0%{
+    transform:translateY(0) rotateY(0deg) scale(1);
+  }
+
+  25%{
+    transform:translateY(-20px) rotateY(15deg) scale(1.1);
+  }
+
+  50%{
+    transform:translateY(10px) rotateY(-12deg) scale(.95);
+  }
+
+  75%{
+    transform:translateY(-15px) rotateY(20deg) scale(1.05);
+  }
+
+  100%{
+    transform:translateY(0) rotateY(0deg) scale(1);
+  }
+
+}
+
+/* glow pulse */
+
+.formula::after{
+  content:'';
+  position:absolute;
+  inset:-6px;
+
+  background:radial-gradient(circle,
+    rgba(37,99,235,.25),
+    transparent 70%
+  );
+
+  filter:blur(8px);
+  opacity:0;
+
+  transition:.4s;
+}
+
+/* hover glow */
+
+.formula:hover::after{
+  opacity:1;
+}
+
+/* cursor repel illusion */
+
+.page:hover .formula{
+  transform:translateZ(10px);
+}
+
+/* different animation delays */
+
+.formula:nth-child(2){animation-delay:-2s}
+.formula:nth-child(3){animation-delay:-4s}
+.formula:nth-child(4){animation-delay:-6s}
+.formula:nth-child(5){animation-delay:-8s}

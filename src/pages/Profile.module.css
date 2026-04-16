@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+.page {
+  min-height: 100vh;
+  background: #f0f4ff;
+  color: #0f172a;
+  font-family: 'Nunito', sans-serif;
+  position: relative;
+}
+
+.grid {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(37,99,235,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37,99,235,0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(240,244,255,0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(37,99,235,0.1);
+}
+
+.navBack {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: rgba(124,58,237,0.7);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+
+.navBack:hover {
+  color: #7c3aed;
+}
+
+.navTitle {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.logoutBtn {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 7px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  background: rgba(255, 68, 102, 0.1);
+  border: 1px solid rgba(255, 68, 102, 0.25);
+  color: #ff6680;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+
+.logoutBtn:hover {
+  background: rgba(255, 68, 102, 0.2);
+  transform: translateY(-1px);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Profile Card ── */
+.profileCard {
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+  border-radius: 22px;
+  padding: 36px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0044aa, #7700aa);
+  border: 2px solid rgba(124,58,237,0.4);
+  box-shadow: 0 0 24px rgba(124,58,237,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.email {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.joinDate {
+  font-size: 12px;
+  color: rgba(232, 232, 240, 0.3);
+}
+
+.bigProgress {
+  width: 100%;
+  max-width: 300px;
+  margin-top: 12px;
+}
+
+.bigProgressTrack {
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(37,99,235,0.06);
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.bigProgressFill {
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bigProgressLabel {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+/* ── Stats Row ── */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.statCard {
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+  border-radius: 14px;
+  padding: 18px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.statIcon {
+  font-size: 20px;
+}
+
+.statNum {
+  font-family: 'Space Mono', monospace;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: #64748b;
+}
+
+/* ── Section ── */
+.section {
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border: 1px solid rgba(37,99,235,0.1);
+}
+
+/* ── Chapter List ── */
+.chapterList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chapterRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+  text-decoration: none;
+  color: #0f172a;
+  transition: all 0.2s;
+}
+
+.chapterRow:hover {
+  background: rgba(37,99,235,0.05);
+  transform: translateX(4px);
+}
+
+.chapterNum {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #94a3b8;
+  min-width: 24px;
+}
+
+.chapterTitle {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chapterStatus {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+
+.chapterStatus[data-state='done'] {
+  color: #0d9488;
+}
+
+.chapterStatus[data-state='visited'] {
+  color: #2563eb;
+}
+
+.chapterStatus[data-state='idle'] {
+  color: #94a3b8;
+}
+
+/* ── Game List ── */
+.gameList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+}
+
+.gameTitle {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.gameScore {
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ── Danger Zone ── */
+.dangerZone {
+  background: rgba(255, 68, 102, 0.05);
+  border: 1px solid rgba(255, 68, 102, 0.15);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.dangerTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ff6680;
+  margin-bottom: 6px;
+}
+
+.dangerText {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.resetBtn {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgba(255, 68, 102, 0.1);
+  border: 1px solid rgba(255, 68, 102, 0.3);
+  color: #ff6680;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+}
+
+.resetBtn:hover {
+  background: rgba(255, 68, 102, 0.2);
+}
+
+@media (max-width: 600px) {
+  .statsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav {
+    padding: 14px 20px;
+  }
+}
+
+/* ── Chapter bar ── */
+.chapterRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.chapterBar {
+  width: 80px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(37,99,235,0.06);
+  overflow: hidden;
+}
+
+.chapterBarFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+/* ── Game score bar ── */
+.gameScoreWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.gameBar {
+  width: 80px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(37,99,235,0.06);
+  overflow: hidden;
+}
+
+.gameBarFill {
+  height: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  transition: width 0.6s ease;
+}
+
+/* ── Quiz history ── */
+.quizList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quizRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid rgba(37,99,235,0.1);
+}
+
+.quizLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quizTopic {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(220, 235, 255, 0.8);
+}
+
+.quizMeta {
+  font-size: 11px;
+  color: #64748b;
+  font-family: 'Space Mono', monospace;
+}
+
+.quizPct {
+  font-family: 'Space Mono', monospace;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.emptyMsg {
+  font-size: 13px;
+  color: #64748b;
+  padding: 16px;
+  text-align: center;
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+}

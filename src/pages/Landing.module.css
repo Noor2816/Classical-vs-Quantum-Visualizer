@@ -1,0 +1,665 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+/* ================= PAGE ================= */
+
+.page{
+  min-height:100vh;
+  background:#f5f7ff;
+  color:#0f0f1a;
+  font-family:'Nunito',sans-serif;
+  overflow-x:hidden;
+  position:relative;
+}
+/* FUTURISTIC HEADING */
+
+.heroTitle{
+  font-family:'Exo 2',sans-serif;
+  font-size:clamp(46px,6vw,86px);
+  font-weight:800;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+}
+
+.heroTitleClassical{
+  background:linear-gradient(90deg,#2563eb,#60a5fa);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.heroTitleQuantum{
+  background:linear-gradient(90deg,#7c3aed,#c084fc);
+  -webkit-background-clip: text ;
+  -webkit-text-fill-color:transparent;
+}
+
+.heroTitleVs{
+  color:#94a3b8;
+}
+
+.heroTitleSub{
+  display:block;
+  font-size:0.35em;
+  margin-top:12px;
+  letter-spacing:0.2em;
+  color:#64748b;
+}
+
+.heroTitleEquation{
+  display:block;
+  font-family:'Space Mono',monospace;
+  font-size:0.3em;
+  margin-top:10px;
+  color:#2563eb;
+}
+
+/* ANIMATED QUBIT BACKGROUND */
+
+.qubitCanvas{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:0.3;
+  z-index:0;
+}
+/* ================= STAR FIELD ================= */
+
+.starCanvas{
+  position:fixed;
+  inset:0;
+  opacity:0.15;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* ================= BACKGROUND GLOWS ================= */
+
+.bgGlow1,.bgGlow2,.bgGlow3{
+  position:fixed;
+  border-radius:50%;
+  filter:blur(100px);
+  z-index:0;
+}
+
+.bgGlow1{
+  width:500px;
+  height:500px;
+  background:rgba(37,99,235,0.15);
+  top:-200px;
+  left:-200px;
+}
+
+.bgGlow2{
+  width:400px;
+  height:400px;
+  background:rgba(124,58,237,0.12);
+  right:-150px;
+  top:40%;
+}
+
+.bgGlow3{
+  width:700px;
+  height:300px;
+  background:rgba(37,99,235,0.08);
+  bottom:-100px;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+/* ================= NAVBAR ================= */
+
+.nav{
+  position:sticky;
+  top:0;
+  z-index:100;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 60px;
+  background:white;
+  border-bottom:1px solid #e5e7ff;
+}
+
+.navLogo{
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.logoOrb{
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+}
+
+.logoTitle{
+  font-family:'Exo 2',sans-serif;
+  font-weight:800;
+  font-size:15px;
+}
+
+.logoSub{
+  font-family:'Space Mono',monospace;
+  font-size:9px;
+  color:#94a3b8;
+}
+
+.navLinks{
+  display:flex;
+  gap:20px;
+}
+
+.navLink{
+  text-decoration:none;
+  color:#475569;
+  font-weight:600;
+  transition:0.2s;
+}
+
+.navLink:hover{
+  color:#2563eb;
+}
+
+.navActions{
+  display:flex;
+  gap:14px;
+}
+
+.navLoginBtn{
+  text-decoration:none;
+  color:#475569;
+}
+
+.navGetStarted{
+  background:#2563eb;
+  color:white;
+  padding:8px 16px;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  position:relative;
+  z-index:1;
+  padding:140px 20px 120px;
+  text-align:center;
+  transition:1s;
+}
+
+.heroBadge{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  background:#eef2ff;
+  border:1px solid #dbe4ff;
+  padding:6px 14px;
+  border-radius:6px;
+  font-family:'Space Mono',monospace;
+  font-size:11px;
+  color:#2563eb;
+}
+
+.heroBadgeDot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:#2563eb;
+}
+
+.heroTitle{
+  margin-top:20px;
+  font-family:'Exo 2',sans-serif;
+  font-size:clamp(40px,6vw,70px);
+  font-weight:800;
+}
+
+.heroTitleClassical{
+  color:#2563eb;
+}
+
+.heroTitleVs{
+  color:#0f0f1a;
+}
+
+.heroTitleQuantum{
+  color:#7c3aed;
+}
+
+.heroTitleSub{
+  font-size:0.45em;
+}
+
+.heroDesc{
+  margin:28px auto;
+  max-width:600px;
+  color:#64748b;
+  line-height:1.6;
+}
+
+.heroBtns{
+  display:flex;
+  gap:16px;
+  justify-content:center;
+}
+
+.btnPrimary{
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  color:white;
+  padding:12px 26px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.btnPrimary:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 30px rgba(37,99,235,0.25);
+}
+
+.btnOutline{
+  border:1px solid #c7d2fe;
+  padding:12px 26px;
+  border-radius:8px;
+  text-decoration:none;
+  color:#2563eb;
+}
+
+/* ================= HERO STATS ================= */
+
+.heroStats{
+  margin-top:60px;
+  display:flex;
+  gap:40px;
+  justify-content:center;
+}
+
+.heroStat{
+  text-align:center;
+}
+
+.heroStatIcon{
+  font-size:18px;
+}
+
+.heroStatNum{
+  font-family:'Space Mono',monospace;
+  font-size:26px;
+  color:#2563eb;
+}
+
+.heroStatLabel{
+  font-size:12px;
+  color:#64748b;
+}
+
+/* ================= FLOATING CARDS ================= */
+
+.floatGroup{
+  margin-top:50px;
+  display:flex;
+  justify-content:center;
+  gap:18px;
+}
+
+.floatCard{
+  background:white;
+  border:1px solid #e5e7ff;
+  padding:10px 16px;
+  border-radius:8px;
+  animation:float 6s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+
+/* ================= FEATURES ================= */
+
+.featuresSection{
+  padding:120px 40px;
+}
+
+.sectionHead{
+  text-align:center;
+}
+
+.sectionTag{
+  font-family:'Space Mono',monospace;
+  font-size:10px;
+  color:#2563eb;
+}
+
+.sectionTitle{
+  font-size:34px;
+  font-weight:800;
+}
+
+.sectionSub{
+  color:#64748b;
+}
+
+.featuresGrid{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+
+.featureCard{
+  background:white;
+  border:1px solid #e5e7ff;
+  padding:28px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.featureCard:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 40px rgba(37,99,235,0.15);
+}
+
+.featureTitle{
+  font-weight:700;
+}
+
+.featureDesc{
+  color:#64748b;
+}
+
+/* ================= TIMELINE ================= */
+
+.timelineGrid{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:30px;
+}
+
+.timelineItem{
+  background:white;
+  border:1px solid #e5e7ff;
+  padding:22px;
+  border-radius:10px;
+}
+
+.timelineStep{
+  color:#7c3aed;
+  font-weight:700;
+}
+
+/* ================= ABOUT ================= */
+
+.aboutSection{
+  padding:120px 40px;
+}
+
+.aboutCard{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+}
+
+.aboutText{
+  color:#64748b;
+}
+
+.aboutItem{
+  display:flex;
+  gap:12px;
+  margin-bottom:20px;
+}
+
+/* ================= CTA ================= */
+
+.ctaBanner{
+  text-align:center;
+  padding:120px 40px;
+}
+
+.ctaTitle{
+  font-size:36px;
+}
+
+.ctaSub{
+  color:#64748b;
+  margin-bottom:20px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+  border-top:1px solid #e5e7ff;
+  padding:30px 60px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.footerText{
+  color:#64748b;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:900px){
+
+.navLinks{
+display:none;
+}
+
+.aboutCard{
+grid-template-columns:1fr;
+}
+
+.heroStats{
+flex-wrap:wrap;
+}
+
+}
+
+/* NAVBAR */
+
+.nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:14px 60px;
+
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(18px);
+
+  border-bottom:1px solid rgba(37,99,235,0.15);
+
+  animation:navFade 0.6s ease;
+}
+
+/* smooth load */
+
+@keyframes navFade{
+  from{
+    opacity:0;
+    transform:translateY(-10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* LOGO */
+
+.navLogo{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  cursor:pointer;
+}
+
+.logoOrb{
+  width:38px;
+  height:38px;
+  border-radius:10px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:18px;
+
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  color:white;
+
+  animation:orbSpin 6s linear infinite;
+}
+
+@keyframes orbSpin{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(360deg)}
+}
+
+.logoTitle{
+  font-family:'Exo 2',sans-serif;
+  font-weight:800;
+}
+
+.logoSub{
+  font-size:10px;
+  color:#64748b;
+}
+
+/* LINKS */
+
+.navLinks{
+  display:flex;
+  gap:28px;
+}
+
+.navLink{
+  position:relative;
+  font-weight:600;
+  text-decoration:none;
+  color:#334155;
+
+  transition:0.25s;
+}
+
+/* hover glow */
+
+.navLink:hover{
+  color:#2563eb;
+}
+
+/* animated underline */
+
+.navLink::after{
+  content:"";
+  position:absolute;
+
+  left:0;
+  bottom:-6px;
+
+  width:0;
+  height:2px;
+
+  background:#2563eb;
+
+  transition:0.3s;
+}
+
+.navLink:hover::after{
+  width:100%;
+}
+
+/* ACTION BUTTONS */
+
+.navActions{
+  display:flex;
+  gap:14px;
+}
+
+.navLoginBtn{
+  text-decoration:none;
+  color:#475569;
+  font-weight:600;
+
+  transition:0.2s;
+}
+
+.navLoginBtn:hover{
+  color:#2563eb;
+}
+
+/* MAIN BUTTON */
+
+.navGetStarted{
+  text-decoration:none;
+
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+  color:white;
+
+  padding:8px 18px;
+  border-radius:8px;
+
+  font-weight:700;
+
+  transition:0.25s;
+}
+
+.navGetStarted:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(37,99,235,0.25);
+}
+/* LOGIN BUTTON */
+
+.navLoginBtn{
+  text-decoration:none;
+  font-family:'Exo 2',sans-serif;
+  font-size:14px;
+  font-weight:600;
+
+  padding:8px 18px;
+  border-radius:8px;
+
+  color:#2563eb;
+  border:1px solid rgba(37,99,235,0.25);
+
+  background:white;
+
+  transition:all 0.25s ease;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* hover animation */
+
+.navLoginBtn:hover{
+  background:#2563eb;
+  color:white;
+
+  transform:translateY(-2px);
+
+  box-shadow:0 6px 16px rgba(37,99,235,0.25);
+}
+
+/* click animation */
+
+.navLoginBtn:active{
+  transform:scale(0.96);
+}

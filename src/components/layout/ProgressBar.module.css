@@ -1,0 +1,38 @@
+.bar {
+  position: sticky; top: 62px; z-index: 90;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 10px 24px;
+  background: rgba(240,244,255,0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(37,99,235,0.1);
+}
+.left { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.track { width: 100px; height: 4px; border-radius: 2px; background: rgba(37,99,235,0.1); overflow: hidden; }
+.fill  { height: 100%; border-radius: 2px; background: linear-gradient(90deg, #2563eb, #7c3aed); transition: width 0.5s ease; }
+.pct   { font-family: 'Space Mono', monospace; font-size: 10px; color: #94a3b8; white-space: nowrap; }
+
+.dots { display: flex; align-items: center; gap: 12px; }
+.dot  {
+  display: block; width: 13px; height: 13px; border-radius: 50%;
+  background: rgba(37,99,235,0.1); border: 2px solid rgba(37,99,235,0.15);
+  transition: all 0.3s; flex-shrink: 0; text-decoration: none;
+}
+.dot[data-state='active']  { background: #7c3aed; border-color: #7c3aed; box-shadow: 0 0 10px rgba(124,58,237,0.4); transform: scale(1.35); }
+.dot[data-state='visited'] { background: #2563eb; border-color: #2563eb; box-shadow: 0 0 8px  rgba(37,99,235,0.35); }
+.dot[data-state='done']    { background: #0d9488; border-color: #0d9488; box-shadow: 0 0 8px  rgba(13,148,136,0.4); }
+.dot[data-state='idle']    { background: rgba(37,99,235,0.08); border-color: rgba(37,99,235,0.1); }
+
+.right { flex-shrink: 0; min-width: 130px; display: flex; justify-content: flex-end; }
+.completeBtn {
+  font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700;
+  padding: 8px 16px; border-radius: 6px; border: none; cursor: pointer;
+  background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.completeBtn:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(37,99,235,0.3); }
+.completedBadge {
+  font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700;
+  color: #0d9488; padding: 8px 16px; border-radius: 6px;
+  background: rgba(13,148,136,0.07); border: 1px solid rgba(13,148,136,0.2);
+}
+@media (max-width: 600px) { .dots { display: none; } }
